@@ -1,0 +1,4 @@
+component,name,numerator,denominator,reference,unit_rule,distance_formula,score_formula
+R1,face length over face width,hairline centre to bottom of chin,cheekbone to cheekbone,1.618,"one consistent unit per pair: photo pixels, mm, cm or inches",abs(ratio-1.618)/1.618,"round(max(0, 100-250*distance))"
+R2,mouth width over nose width,mouth corner to mouth corner,outer nostril edge to outer nostril edge,1.618,"one consistent unit per pair: photo pixels, mm, cm or inches",abs(ratio-1.618)/1.618,"round(max(0, 100-250*distance))"
+R3,lip centre to chin over lip centre to nose base,lip centre line to bottom of chin,lip centre line to base of the nose,1.618,"one consistent unit per pair: photo pixels, mm, cm or inches",abs(ratio-1.618)/1.618,"round(max(0, 100-250*distance))"
