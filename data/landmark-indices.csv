@@ -1,0 +1,13 @@
+index,role,anatomical_landmark,used_in
+2,nose_base,base of the nose (subnasale level),R3 denominator
+10,mesh_top,topmost predicted mesh point above the forehead,hairline fallback only
+13,lip_upper,upper lip centre contact point,R3 numerator (midpoint input)
+14,lip_lower,lower lip centre contact point,R3 numerator (midpoint input)
+61,mouth_left,left mouth corner (cheilion),R2 numerator
+98,nose_wing_left,left outer nostril edge (alare),R2 denominator
+152,chin,bottom of the chin (menton),R1 numerator and R3 numerator
+234,cheek_left,left cheekbone point (zygomatic),R1 denominator
+291,mouth_right,right mouth corner (cheilion),R2 numerator
+327,nose_wing_right,right outer nostril edge (alare),R2 denominator
+454,cheek_right,right cheekbone point (zygomatic),R1 denominator
+H,hairline_center,centre of the hairline (or the documented fallback point),R1 numerator
