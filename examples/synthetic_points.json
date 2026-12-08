@@ -1,0 +1,17 @@
+{
+  "note": "Synthetic coordinates on a 1000x1000 px canvas, constructed so all three ratios land on phi. The hairline point is supplied explicitly; delete it to see the fallback (chin + 1.15 * (mesh_top - chin)) take over. Not a photo of a person and not a population reference.",
+  "landmarks": {
+    "152": [500.0, 800.0],
+    "234": [300.0, 450.0],
+    "454": [700.0, 450.0],
+    "61": [430.0, 600.0],
+    "291": [570.0, 600.0],
+    "98": [456.7367, 480.0],
+    "327": [543.2633, 480.0],
+    "13": [480.0, 600.0],
+    "14": [520.0, 600.0],
+    "2": [500.0, 476.3906],
+    "10": [500.0, 100.0]
+  },
+  "hairline": [500.0, 152.8]
+}
