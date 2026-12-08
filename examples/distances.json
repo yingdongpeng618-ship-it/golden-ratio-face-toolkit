@@ -1,0 +1,9 @@
+{
+  "note": "Synthetic arithmetic example in one consistent unit (same numbers as the site's worked example). Not facial measurements.",
+  "face_length": 20,
+  "face_width": 13,
+  "mouth_width": 5.2,
+  "nose_width": 3.2,
+  "lip_to_chin": 3.4,
+  "lip_to_nose_base": 2.1
+}
